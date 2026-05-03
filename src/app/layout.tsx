@@ -26,7 +26,9 @@ export const metadata: Metadata = {
     description:
       "Building production-grade GenAI applications, agentic systems, and automation platforms.",
     type: "website",
+    url: "https://kumarganeshmagam.github.io/portfolio/",
   },
+  metadataBase: new URL("https://kumarganeshmagam.github.io"),
 };
 
 export default function RootLayout({
